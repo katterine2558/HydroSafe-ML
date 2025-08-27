@@ -65,7 +65,7 @@ pip install -r requirements.txt
 ```
 4) **Ubica el dataset**
 ``` bash
-Coloca tu CSV en data/ (por ejemplo: data/bike_sharing.csv).
+Coloca tu CSV en data/ (por ejemplo: data/water_potability.csv).
 ```
 5) **Ejecuta el notebook**
 
